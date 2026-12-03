@@ -1,0 +1,19 @@
+<Window x:Class="CICD_Test.App.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="CICD Test Calculator" Height="220" Width="420">
+    <StackPanel Margin="16">
+        <StackPanel Orientation="Horizontal">
+            <TextBox x:Name="ATextBox" Width="80" Margin="0,0,8,0" />
+            <ComboBox x:Name="OperationBox" Width="60" Margin="0,0,8,0" SelectedIndex="0">
+                <ComboBoxItem Content="+" />
+                <ComboBoxItem Content="-" />
+                <ComboBoxItem Content="*" />
+                <ComboBoxItem Content="/" />
+            </ComboBox>
+            <TextBox x:Name="BTextBox" Width="80" Margin="0,0,8,0" />
+            <Button Content="=" Width="40" Click="Calculate_Click" />
+        </StackPanel>
+        <TextBlock x:Name="ResultText" Margin="0,16,0,0" FontSize="18" />
+    </StackPanel>
+</Window>
